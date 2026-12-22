@@ -3,6 +3,7 @@ import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { getContent } from '../lib/content';
 import { createOrganizationJsonLd, createPageMetadata, createWebsiteJsonLd, siteName, siteUrl } from '../lib/seo';
+import Analytics from '../components/Analytics';
 import WhatsAppButton from '../components/WhatsAppButton';
 
 const content = getContent();
@@ -72,6 +73,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         {children}
         <WhatsAppButton />
+        <Analytics />
       </body>
     </html>
   );
